@@ -1,0 +1,12 @@
+{
+  "name": "hidden-body-bits",
+  "private": true,
+  "type": "module",
+  "description": "A figure that shows only as a gap in a grid of bits spelling hidden",
+  "scripts": {
+    "build": "bun index.js"
+  },
+  "dependencies": {
+    "@resvg/resvg-js": "2.6.2"
+  }
+}
